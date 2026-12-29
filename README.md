@@ -1,12 +1,14 @@
 # Hi, I'm Elyas Enayatullah 👋
-### Software Engineering Student at Istanbul Gelişim University
 
--  I’m currently working on my **University Projects**.
--  I’m currently learning **Java, C, and Web Development**.
+Software Engineering student at Istanbul Gelişim University.
 
+## ⚽ Featured project: Panenka
+Football challenge games to play online with friends, in Arabic, English and French.
 
----
+- Real-time multiplayer rooms, daily challenges and leaderboards
+- Built with JavaScript, Tailwind CSS, Cloudflare Workers, Durable Objects and D1
 
-###  Tech Stack
-- **Languages:** Java, C, HTML, CSS, JavaScript
-- **Tools:** VS Code, Git
+**[Play it live →](https://play.panenka-kora.workers.dev/)**
+
+## 🛠️ Tech
+JavaScript · HTML · CSS · Java · C · Git · Cloudflare
