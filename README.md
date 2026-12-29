@@ -1,16 +1,16 @@
-# Hi, I'm Elyas 👋
+# Elyas Enayatullah
 
-I'm a third-year Software Engineering student at Istanbul Gelişim University. I'm still learning, and cybersecurity is the field I'm most interested in.
+Third-year Software Engineering student at Istanbul Gelişim University, learning cybersecurity.
 
-## 🔐 What I'm learning
-- Networking with Cisco Networking Academy
-- Security basics on TryHackMe
-- Kali Linux and Python scripting
+### Experience
+**Cybersecurity Intern**, Istanbul Gelisim University Cybersecurity Application and Research Center (Aug – Sep 2026)
+OSINT, network reconnaissance basics and Python scripting.
 
-I completed a 30-day internship at my university's cybersecurity research centre, working on OSINT, network reconnaissance and Python.
+### Currently learning
+Computer networking (Cisco Networking Academy) · Security fundamentals (TryHackMe) · Kali Linux
 
-## 🛠️ What I use
+### Languages and tools
 Python · Java · C · JavaScript · SQL · Git · Linux
 
-## 📁 A project I made
-[Panenka](https://play.panenka-kora.workers.dev/): a football quiz website I built while learning web development.
+### Contact
+[LinkedIn](https://www.linkedin.com/in/elyas-enayatullah-987067374/)
