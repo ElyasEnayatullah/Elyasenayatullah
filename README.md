@@ -13,7 +13,7 @@ Computer networking (Cisco Networking Academy) · Security fundamentals (TryHack
 Python · Java · C · JavaScript · SQL · Git · Linux
 
 ### Projects
-[Panenka](https://play.panenka-kora.workers.dev/): a football quiz website I made while learning web development.
+[Panenka](https://play.panenka-kora.workers.dev/): a football quiz website I made while learning web development, with the help of AI tools. It has live multiplayer rooms, server-side score checks and rate limiting.
 
 ### Contact
 [LinkedIn](https://www.linkedin.com/in/elyas-enayatullah-987067374/)
